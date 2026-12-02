@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.58",
-    "releaseDate":  "2026-12-01T14:42:15Z",
+    "version":  "1.1.59",
+    "releaseDate":  "2026-12-02T04:52:14Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.58/xTools-1.1.58-windows-x64.zip",
-    "sha256":  "6d32fc6166f1095f9f1b94a1785c4f0948b4c0b36dcf7c112ad88b3b59730d4d",
-    "releaseNotes":  "Add sort switch: newest created for own repositories, recently starred for starred repositories."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.59/xTools-1.1.59-windows-x64.zip",
+    "sha256":  "e1a186949f92c1d78c3a96a371bf92f836bf1e3422d75d41ee3fcf3af5603f35",
+    "releaseNotes":  "Add Fork button for starred repositories, local mirror clone with size display, and private backup repositories."
 }
