@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.59",
-    "releaseDate":  "2026-12-02T04:52:14Z",
+    "version":  "1.1.63",
+    "releaseDate":  "2026-12-02T09:46:37Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.59/xTools-1.1.59-windows-x64.zip",
-    "sha256":  "e1a186949f92c1d78c3a96a371bf92f836bf1e3422d75d41ee3fcf3af5603f35",
-    "releaseNotes":  "Add Fork button for starred repositories, local mirror clone with size display, and private backup repositories."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.63/xTools-1.1.63-windows-x64.zip",
+    "sha256":  "ccbfba083a0ae148e12b6d64214d7ab2c74a26d6a5748644843125ff8706bb22",
+    "releaseNotes":  "Fix hang from retried fork checks; show clone/backup progress, elapsed time and Cancel; move row actions below the title."
 }
