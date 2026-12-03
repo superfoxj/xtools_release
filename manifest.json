@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.63",
-    "releaseDate":  "2026-12-02T09:46:37Z",
+    "version":  "1.1.64",
+    "releaseDate":  "2026-12-03T03:53:10Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.63/xTools-1.1.63-windows-x64.zip",
-    "sha256":  "ccbfba083a0ae148e12b6d64214d7ab2c74a26d6a5748644843125ff8706bb22",
-    "releaseNotes":  "Fix hang from retried fork checks; show clone/backup progress, elapsed time and Cancel; move row actions below the title."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.64/xTools-1.1.64-windows-x64.zip",
+    "sha256":  "592f323441cedb2410f6b253172273d113ee463c42e05dfd30d972f04678396e",
+    "releaseNotes":  "Add a local GitHub repository list to Settings."
 }
