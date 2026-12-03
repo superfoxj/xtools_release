@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.65",
-    "releaseDate":  "2026-12-03T04:00:07Z",
+    "version":  "1.1.66",
+    "releaseDate":  "2026-12-03T13:39:41Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.65/xTools-1.1.65-windows-x64.zip",
-    "sha256":  "aa75f14fc9d80b684c8cbf176f17d2df8d207a153832e60157571ed07c30ec14",
-    "releaseNotes":  "Repository search is now a collapsible magnifier that expands on click."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.66/xTools-1.1.66-windows-x64.zip",
+    "sha256":  "a54df0591ee53542861045a0442eb0b5aead5ff1b2127e56d6697c3f74cd91b6",
+    "releaseNotes":  "Remember sort per mode; Forked mode with local check; recognise renamed forks."
 }
