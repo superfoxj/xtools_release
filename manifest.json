@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.72",
-    "releaseDate":  "2026-12-07T09:00:19Z",
+    "version":  "1.1.73",
+    "releaseDate":  "2026-12-07T09:08:12Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.72/xTools-1.1.72-windows-x64.zip",
-    "sha256":  "186491228bc28888391f23770707aaedfdff13d6a30edef979c110270b1b7e2e",
-    "releaseNotes":  "Fixed Immich drag-out never starting (start message was posted to the wrong window)."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.73/xTools-1.1.73-windows-x64.zip",
+    "sha256":  "5bd7aa2e5590fa1bcf49e9f07f2b9263a898067a298c3ab985162971837f329c",
+    "releaseNotes":  "Immich Gallery: drop files anywhere on the gallery to upload."
 }
