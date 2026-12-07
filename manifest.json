@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.73",
-    "releaseDate":  "2026-12-07T09:08:12Z",
+    "version":  "1.1.74",
+    "releaseDate":  "2026-12-07T09:19:44Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.73/xTools-1.1.73-windows-x64.zip",
-    "sha256":  "5bd7aa2e5590fa1bcf49e9f07f2b9263a898067a298c3ab985162971837f329c",
-    "releaseNotes":  "Immich Gallery: drop files anywhere on the gallery to upload."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.74/xTools-1.1.74-windows-x64.zip",
+    "sha256":  "c9548f3531c68c6bdc24a2608349902259381ac45775aa0ea02d990cf9acaa72",
+    "releaseNotes":  "Immich Gallery: thumbnail size slider, compact drop bar, panel moved to the top."
 }
