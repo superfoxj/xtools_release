@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.74",
-    "releaseDate":  "2026-12-07T09:19:44Z",
+    "version":  "1.1.75",
+    "releaseDate":  "2026-12-07T09:26:05Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.74/xTools-1.1.74-windows-x64.zip",
-    "sha256":  "c9548f3531c68c6bdc24a2608349902259381ac45775aa0ea02d990cf9acaa72",
-    "releaseNotes":  "Immich Gallery: thumbnail size slider, compact drop bar, panel moved to the top."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.75/xTools-1.1.75-windows-x64.zip",
+    "sha256":  "98653d2ebee86ee3e6148afdd2a9ab4bdefd82eb5e6646f4fa3f049f24e9c734",
+    "releaseNotes":  "Immich Gallery: hide trashed, archived and hidden assets."
 }
