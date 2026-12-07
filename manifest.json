@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.76",
-    "releaseDate":  "2026-12-07T09:35:04Z",
+    "version":  "1.1.77",
+    "releaseDate":  "2026-12-07T09:41:38Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.76/xTools-1.1.76-windows-x64.zip",
-    "sha256":  "b577fba848ef251462791d27401b4e2a7b1e2f859af1fbf45d4643eb81a07fb1",
-    "releaseNotes":  "Narrower left panel; Immich favorites view; right-click to favorite or trash."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.77/xTools-1.1.77-windows-x64.zip",
+    "sha256":  "d9229855152e9adc17dc347dfd27c272a8c77d540e9e8e7265a56a7968a95833",
+    "releaseNotes":  "Immich Gallery: click a photo to view it enlarged."
 }
