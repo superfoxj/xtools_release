@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.71",
-    "releaseDate":  "2026-12-07T08:56:59Z",
+    "version":  "1.1.72",
+    "releaseDate":  "2026-12-07T09:00:19Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.71/xTools-1.1.71-windows-x64.zip",
-    "sha256":  "fe7486e12e426193ad632bfd3788d0ae9ae566105b3177e2d105fa17ffc066d7",
-    "releaseNotes":  "Immich drag-out starts from the message loop with DoDragDrop and logs drop results."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.72/xTools-1.1.72-windows-x64.zip",
+    "sha256":  "186491228bc28888391f23770707aaedfdff13d6a30edef979c110270b1b7e2e",
+    "releaseNotes":  "Fixed Immich drag-out never starting (start message was posted to the wrong window)."
 }
