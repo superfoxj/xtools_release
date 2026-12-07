@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.81",
-    "releaseDate":  "2026-12-07T12:02:04Z",
+    "version":  "1.1.82",
+    "releaseDate":  "2026-12-07T13:41:00Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.81/xTools-1.1.81-windows-x64.zip",
-    "sha256":  "e5503f987aef3020ef3f6406abe5700ed06e236caf2f6fc55b8494afa6a106df",
-    "releaseNotes":  "Mouse-wheel scrolling no longer stops over a tile name; Show in folder works with any file name."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.82/xTools-1.1.82-windows-x64.zip",
+    "sha256":  "644fcbecab8fb4a71e9fdb5a89fc51ec030dcd3f48e86365e954d34d0a8b90bb",
+    "releaseNotes":  "Newly uploaded photos show their thumbnails once Immich has made them, without a manual refresh."
 }
