@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.88",
-    "releaseDate":  "2026-12-08T04:17:04Z",
+    "version":  "1.1.89",
+    "releaseDate":  "2026-12-08T05:01:07Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.88/xTools-1.1.88-windows-x64.zip",
-    "sha256":  "124b60e426a181f2f17573628c4e9ea376d4f469ff520faf4bb9cce9da7a47af",
-    "releaseNotes":  "Settings now have a volume slider for the upload-finished sound."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.89/xTools-1.1.89-windows-x64.zip",
+    "sha256":  "8a5e3333c8d87cdb7dcf1a6a14c0ae5d079b4c49a8a39123923760c430c50c0b",
+    "releaseNotes":  "The home page side panel can be collapsed into a narrow icon rail."
 }
