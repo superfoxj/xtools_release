@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.90",
-    "releaseDate":  "2026-12-08T06:43:21Z",
+    "version":  "1.1.91",
+    "releaseDate":  "2026-12-08T14:32:38Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.90/xTools-1.1.90-windows-x64.zip",
-    "sha256":  "c2282a822c7da0a82f94f704c93458453560ba96afec7f01b0d47755102f5337",
-    "releaseNotes":  "A warning sound plays when an upload on the floating icon is a duplicate."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.91/xTools-1.1.91-windows-x64.zip",
+    "sha256":  "a56198577ecff674631ec19f8f022bee2af11b7503393cabb3e6f92a04bc716d",
+    "releaseNotes":  "Immich Gallery shows recently used photos next to the header buttons; the number is selectable (0-10, default 3)."
 }
