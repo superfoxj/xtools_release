@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.83",
-    "releaseDate":  "2026-12-08T03:12:05Z",
+    "version":  "1.1.84",
+    "releaseDate":  "2026-12-08T03:15:18Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.83/xTools-1.1.83-windows-x64.zip",
-    "sha256":  "70aa5054507f9ae87ffeedd83345641ad3d238c6430574bd2c8655e02a94b0b5",
-    "releaseNotes":  "Added a floating upload icon: drag photos onto it to upload to Immich."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.84/xTools-1.1.84-windows-x64.zip",
+    "sha256":  "7e1fc4c9b338ab00a56f4dc835c902eca555ac2bce2dc578ca934e297caf24bf",
+    "releaseNotes":  "The floating upload icon now shows the xTools app icon."
 }
