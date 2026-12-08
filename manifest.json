@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.85",
-    "releaseDate":  "2026-12-08T03:19:48Z",
+    "version":  "1.1.86",
+    "releaseDate":  "2026-12-08T03:47:45Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.85/xTools-1.1.85-windows-x64.zip",
-    "sha256":  "16a79f2107e9ebaa7ee474c21711944dd645e078be3345051ceee0a07a720cfe",
-    "releaseNotes":  "The floating upload icon now has a transparent background."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.86/xTools-1.1.86-windows-x64.zip",
+    "sha256":  "b49f67a4f2f1587c57c79277998879e5241abe5e21225e0327ea1ed053716896",
+    "releaseNotes":  "The floating upload icon stays next to the main window; double clicking it shows or hides the window."
 }
