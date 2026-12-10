@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.92",
-    "releaseDate":  "2026-12-08T14:43:12Z",
+    "version":  "1.1.93",
+    "releaseDate":  "2026-12-10T05:11:24Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.92/xTools-1.1.92-windows-x64.zip",
-    "sha256":  "532e23072a2e291912f4b0c4570b754c3cd558ce1283cd7cf337b79a48107ddb",
-    "releaseNotes":  "Immich Gallery: frequently used photos stay in front of the recent strip; the last slot shows the newest one."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.93/xTools-1.1.93-windows-x64.zip",
+    "sha256":  "5eb7a4e5c9b9bad3f2cda94232a20c45603997a6e090a2dad2102f3b3a10cebe",
+    "releaseNotes":  "Remember whether the floating icon was open and reopen it after a restart."
 }
