@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.93",
-    "releaseDate":  "2026-12-10T05:11:24Z",
+    "version":  "1.1.94",
+    "releaseDate":  "2026-12-10T06:03:09Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.93/xTools-1.1.93-windows-x64.zip",
-    "sha256":  "5eb7a4e5c9b9bad3f2cda94232a20c45603997a6e090a2dad2102f3b3a10cebe",
-    "releaseNotes":  "Remember whether the floating icon was open and reopen it after a restart."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.94/xTools-1.1.94-windows-x64.zip",
+    "sha256":  "8e05668a4388269729352bc5dada477ca76d6224c6ad6b0073d68d7ceb47be67",
+    "releaseNotes":  "Recently used assets are never pruned from the drag cache; cache hits refresh usage time."
 }
