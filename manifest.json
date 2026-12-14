@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.98",
-    "releaseDate":  "2026-12-14T05:50:30Z",
+    "version":  "1.1.99",
+    "releaseDate":  "2026-12-14T06:01:12Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.98/xTools-1.1.98-windows-x64.zip",
-    "sha256":  "87de20345bc97dea146fee85dc3fddd1a13dc31bb16b910bb167853d0059dcc9",
-    "releaseNotes":  "Replace Sync fork with All update (sync fork, update local clone, push backup), show Check local in own repositories mode, and color fork titles green/yellow by backup status."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.99/xTools-1.1.99-windows-x64.zip",
+    "sha256":  "d8e3ce09627b170cfae0770d173356e97f79219a392ad52d24ec72a03f6ed992",
+    "releaseNotes":  "Automatically check and persist local/backup repository status on load, color both fork and private backup titles green/yellow, and check newly created forks automatically."
 }
