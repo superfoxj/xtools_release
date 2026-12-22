@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.101",
-    "releaseDate":  "2026-12-21T10:39:33Z",
+    "version":  "1.1.102",
+    "releaseDate":  "2026-12-22T11:37:23Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.101/xTools-1.1.101-windows-x64.zip",
-    "sha256":  "055c9b761ca3beac05b55501def3795577605fc246700aaf120d98d98e17e006",
-    "releaseNotes":  "Fold the Blender agent card on the home page into one row."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.102/xTools-1.1.102-windows-x64.zip",
+    "sha256":  "5d26ec8dcc8039f174d9d0c2cd3e959138375d0377b761d0e17d9705db085ec9",
+    "releaseNotes":  "Add \"Save to Immich\" to the browser image right-click menu (Edge/Chrome extension, set up in Settings)."
 }
