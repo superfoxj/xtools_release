@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.102",
-    "releaseDate":  "2026-12-22T11:37:23Z",
+    "version":  "1.1.103",
+    "releaseDate":  "2026-12-24T04:31:41Z",
     "mandatory":  false,
     "packageType":  "patch",
     "baseVersion":  "1.1.42",
-    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.102/xTools-1.1.102-windows-x64.zip",
-    "sha256":  "5d26ec8dcc8039f174d9d0c2cd3e959138375d0377b761d0e17d9705db085ec9",
-    "releaseNotes":  "Add \"Save to Immich\" to the browser image right-click menu (Edge/Chrome extension, set up in Settings)."
+    "downloadUrl":  "https://github.com/superfoxj/xtools_release/releases/download/v1.1.103/xTools-1.1.103-windows-x64.zip",
+    "sha256":  "9ef5aaf753eb0887cebaaa9db4847f12e8290164c4e9085c75c239c0f680b705",
+    "releaseNotes":  "Fix the floating icon disappearing behind other always-on-top windows, including the maximized xTools window."
 }
